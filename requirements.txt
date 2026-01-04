@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+textblob
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-core
+transformers
+faiss-cpu
+torch
+sentence-transformers
